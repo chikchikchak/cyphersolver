@@ -1,0 +1,51 @@
+C01 _gi_decei_ciemandaiunimeso_scrosoauomtraeiceleniaquansoeraacquso_
+    _·i_decei_chemandaiun··es·_s·r·s·auostraexcelen·aquantoeraacqus·_
+     ^         ^         ^^  ^  ^ ^ ^   ^    ^     ^     ^         ^
+C02 undelise_ancorrainielandiaaquelaferrade_cieierra_ietianato_
+    u·delise_ancorrain·e·andiaaquelaferrade_che·erra_iethafato_
+     ^                ^ ^                    ^ ^        ^ ^
+C03 dec_saremoltegenteetiamnesianin_moltoietiamesosoltegenteinquellaonsula
+    de·_·aremoltegenteetiamnesian·n_·olto_ethaue·omoltegenteinquella·nsula
+      ^ ^                        ^  ^    ^  ^ ^ ^ ^                 ^
+C04 duiitandidelaltraconso_ielandiainortsanaliintemsaofaranouitailisoei_secaafuesta
+    dubitand·delaltraconso_iemandia··ort·a··liintemp·ofaranouitaglisoe·_pectaquesta
+      ^     ^                ^     ^^   ^ ^^       ^^           ^     ^ ^  ^ ^
+C05 dietadelss_ieuoleamererequiinir_tremeleaqruoeriundeauestode_ian_
+    ·ietadel··_heuolea·ererequiin·r_tre·e·ea··u·eriu·dequestode_·an_
+    ^       ^^ ^      ^          ^     ^ ^  ^^ ^    ^  ^        ^
+C06 _sedicecieli_mandarenelducasodeoelordoueladuciesaiadestonnuto_
+    _·edicecheli_mandarenelducatode·elordouel·duchesa·a·esto··uto_
+     ^      ^                  ^   ^         ^   ^   ^ ^    ^^
+C07 elducasuomarisoetliiain_quelosuofigl_ciealstauolsadestonessudeldito_
+    elducasuo·ari·oetlihain_quelosuofigl_cheal··auo·tadestone··udeldito_
+             ^   ^     ^                  ^   ^^   ^^        ^^
+C08 ducasuossadreiiesiani_tramedel_iseriauerqueloducasoiiouedutoleterede_
+    ducasuo··adrechesian·_tra·edel_·perhauerqueloducato··oueduto·eterede_
+           ^^    ^^     ^    ^     ^^  ^             ^ ^^       ^
+C09 in_lisodelssasatoiscroueaiiciemandaarmataser_ieserr_
+    in_li·odel·pasato·scriuea·ichemandaarmataper_heperr_
+         ^    ^^     ^   ^   ^  ^            ^   ^ ^
+C10 _isadisandaauageneieinania_saouoseauenisoleanaleiicieninsecredeissurilili_
+    _i·adi·anda·ua·ene·e·nanza_sa·uose·uenisole···lexichenonsecrede··pur·mili_
+      ^   ^    ^  ^   ^ ^   ^    ^    ^        ^^^  ^  ^  ^        ^^^  ^^
+C11 _sserli_eiliiggereni_ienesersoedenaroietilaiduciesaieeunaiiei_
+    _·perli_e·li···ereni_·enepersoede·aro·et··a·duche·aieeunache·_
+     ^^      ^  ^^^      ^   ^       ^   ^  ^^ ^   ^ ^       ^^ ^
+C12 _elcinede_oranoamierlandidesuelodiiieacaleiiser_auaialadieta_
+    _el·inede_·ran·a··er·and·dequelod·chequale··per_·ua·a·adieta_
+       ^      ^   ^ ^^  ^   ^  ^     ^^^ ^^   ^^^   ^  ^ ^
+C13 etia_licarsit_li_delareaina_dicantric_nasnili_
+    et·a_li·ar·it_li_delare·in·_dic·ntric_na···li_
+      ^    ^  ^            ^  ^    ^        ^^^
+C14 cidaimericesandia_eicelentoaieirecordicie_aosaiauereaualcie_issr_
+    ·ida··eri·emandia_excelent·a·e·record·che_assahauerequalche_···r_
+    ^   ^^   ^ ^       ^      ^ ^ ^      ^ ^   ^  ^     ^    ^  ^^^
+C15 _cieliami_redelisafinincredaser_ciesoaianaleieieinincercaser_cie_
+    _cheliam·_redeli·a····ncredaper_chesoa···alehe·e·n···ercaper_che_
+      ^     ^       ^ ^^^^      ^    ^    ^^^   ^ ^ ^ ^^^    ^    ^
+C16 sserliiq_demediciedelir_mandaiauasroalseli_ineinauaieiduiisoat
+    ·perli··_demediciedel·r_mandaiquatroa··eli_ineinquale·dubitoa_
+    ^^    ^^             ^        ^  ^   ^^         ^  ^ ^  ^ ^  ^
+C17 irugisdie_ndei_sseruestre_eicelentie_fidelemser_mssesumalissrandumi_
+    brugisdie_·de·_·peruestre_excelentie_fidelesser_u··e·umali··rand···_
+    ^         ^  ^ ^^          ^               ^    ^^^ ^     ^^    ^^^

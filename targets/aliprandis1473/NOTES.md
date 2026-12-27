@@ -249,3 +249,16 @@ Only the third column is a strict count. Tokens are the draft's own divisions, a
 ### Transcription doubts (R5511, R5513)
 
 - All label groups listed just above - read: as in the rows; checked: decode only; full images refused to us on DECODE, so every proposed word stays a hole.
+
+## 27 Dec 2026: R5511, draft reading against the frozen read, and a revised key K2 (no image seen)
+
+State: R5511 stays **decoded, not read**. Draft reading (chikchikchak), made by an AI agent (Claude Opus 5.5) after the maintainers pointed in #4277 to prabal-rje's `key/R5511_p1_frozen-read.txt`.
+
+- **The two files line up.** The decode has 1,091 signs, 64 of them unread (`[?]`); the frozen read has 1,027 places, one for each read sign. Set side by side they agree in length row by row (`r5511_side.txt`, made by `python r5511_tools.py side`, which checks the count).
+- **K2.** Four label values changed from prabal-rje's key, each from the counts of his own frozen read (`key/R5511_p1_key.tsv`, last column) and the label notes above: AG = h (frozen read h 24, null 13, i 6, x 4, b 3, z 1), AY = null (null 26 of 33), AX = q (*questa*, C04), AP AP and AP = p (KubaFracek; frozen read p 14, null 18). `r5511_k2_decode.txt` is the output (`python r5511_tools.py k2`). AG stays a homograph: under K2 the words with *x* (*excelentia*), *b* (*dubitando*, *Brugis*) and the *li* of C07 come out wrong, and are marked as changes in the reading.
+- **Reading.** `r5511_reading_draft.md` and `r5511_translation_draft.md`, row by row, every hole marked. **104 of 285 word slots are the K2 decode letter for letter (36.5%)**; 86 of 285 (30.2%) against prabal-rje's key unchanged. `python r5511_tools.py check` recounts and fails if a plain word is not in the decode in order. The slots are the reading's own (an unread run counts as the words it seems to hide), so this is not comparable with the token count of 26 Dec above. Far under the read bar: most rows have holes.
+- **What the reading adds to the 26 Dec notes.** C03 *et ha meso molte gente in quella insula* (with *Ielandia*, C02 and C04); C04-C05 *expecta questa dieta*; C08 *Ho veduto le letere de [...]*; C10 *anglexi, che non se crede*; C11 *[?viene] per [?soe] denaro, et la duchesa [...]*; C12 *la dieta*; C13 *de la regina*; C14 *me ricomando a excelentia [...] et recordo che*; C17 *fidelem servulum Petrum Aliprandum*.
+- **Guelders.** Who is *la duchesa* in C06 is not settled. Either Catherine of Cleves, wife of Duke Arnold (then *el duca suo marito* is Arnold and *quelo suo figl[iolo]* is Adolf, held by Charles the Bold since 1471), or Catherine of Bourbon, wife of Adolf (then the husband is Adolf, held, and the son is the young Charles of Egmond). Both are consistent with R5512 and *CSP Milan* I no. 245; the holes in C06-C08 do not decide. No source was checked for this beyond those two.
+- **Where the gain is.** Most holes sit on the same labels as before (AN *s/t*, AM *m/s/u*, AG, the 64 unread signs). They need the DECODE image (#4277), not more work on the rows.
+
+R5513 was set beside its frozen read the same way (806 read signs, the two agree in length) but not read further: it has more unread signs, and the phrases in the 26 Dec notes are what it gives.
